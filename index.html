@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ToDo</title>
+</head>
+<body>
+<!-- Часы -->
+    <section class="date_time">
+    <h1 class="current_time"><span class="HH">99</span><span class="Blink">:</span><span class="MM">99</span></h1>
+    <span class="date">
+        13 января, вторник
+    </span>        
+    </section>
+
+    <!-- Список задач -->
+    <main class="task_list">
+    </main>
+    
+    <!-- Кнопка "Добавить задачу" -->
+    <button class="add_task" onclick="openTaskCreationTool()">
+    </button>
+
+    <!-- Меню добавления задачи -->
+    <section class="new_task">
+        <form action="" id="taskForm">
+            <input type="text" value="Имя задачи" id="taskName">
+                <div>
+                    <input type="date" name="" id="taskDate">
+                    <input type="time" name="" id="taskTime">
+                </div>
+            <input type="submit">
+        </form>
+    </section>
+
+    <!-- Навигация -->
+    <nav>
+        <div class=""></div>
+        <div class=""></div>
+        <div class=""></div>
+    </nav>
+    <script src="script.js"></script>
+</body>
+</html>
